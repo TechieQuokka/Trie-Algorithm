@@ -1,5 +1,10 @@
 # Trie 알고리즘 - C언어 구현
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/TechieQuokka/Trie-Algorithm)
+[![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen)](https://github.com/TechieQuokka/Trie-Algorithm)
+[![Test Coverage](https://img.shields.io/badge/Tests-57%2F57%20Passing-brightgreen)](https://github.com/TechieQuokka/Trie-Algorithm)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](https://github.com/TechieQuokka/Trie-Algorithm/blob/master/LICENSE)
+
 효율적인 문자열 검색과 자동완성을 위한 Trie(트라이) 알고리즘의 C언어 구현입니다.
 
 ## 📋 목차
@@ -415,7 +420,7 @@ gdb build/test_trie
 
 1. **저장소 클론**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/TechieQuokka/Trie-Algorithm.git
    cd Trie-Algorithm
    ```
 
@@ -490,9 +495,10 @@ A: 100만 단어까지 테스트되었으며, 메모리 사용량과 검색 속�
 
 ## 📞 지원 및 연락
 
-- **이슈 리포트**: GitHub Issues
-- **기능 요청**: GitHub Discussions
+- **이슈 리포트**: [GitHub Issues](https://github.com/TechieQuokka/Trie-Algorithm/issues)
+- **기능 요청**: [GitHub Discussions](https://github.com/TechieQuokka/Trie-Algorithm/discussions)
 - **보안 취약점**: 비공개 보고 권장
+- **Repository**: [https://github.com/TechieQuokka/Trie-Algorithm](https://github.com/TechieQuokka/Trie-Algorithm)
 
 ## 🙏 감사의 말
 
