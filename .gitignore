@@ -1,0 +1,44 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.a
+*.so
+*.dll
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Test output files
+test_trie.txt
+sample_dict.txt
+memory_test.txt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Core dumps
+core
+core.*
+
+# Memory debugging
+*.gcda
+*.gcno
+*.gcov
+
+# Backup files
+*.bak
+*.backup
